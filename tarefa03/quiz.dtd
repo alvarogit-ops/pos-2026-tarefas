@@ -1,0 +1,8 @@
+<!ELEMENT quiz (questao+)>
+<!ELEMENT questao (pergunta, alternativa+)>
+<!ATTLIST questao id CDATA #REQUIRED>
+<!ELEMENT pergunta (#PCDATA)>
+<!ELEMENT alternativa (#PCDATA)>
+<!ATTLIST alternativa
+    letra (a|b|c|d) #REQUIRED
+    correta (sim|nao) #REQUIRED>
